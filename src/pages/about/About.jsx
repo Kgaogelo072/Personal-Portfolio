@@ -2,7 +2,6 @@ import React from 'react';
 import Info from '../../components/Info';
 import Stats from '../../components/Stats';
 import {FaDownload} from 'react-icons/fa';
-import CV from '../../assets/kgaogelo.pdf'
 import Skills from '../../components/Skills';
 import {resume} from '../../data';
 import ResumeItem from '../../components/ResumeItem';
@@ -24,12 +23,12 @@ const About = () => {
             <ul className='info__list grid'>
               <Info />
             </ul>
-            <a href={CV} download='' className='button'>
+            <span className='button' aria-disabled='true' style={{ cursor: 'not-allowed', opacity: 0.6 }}>
               Download CV
               <span className='button__icon'>
                 <FaDownload />
               </span>
-            </a>
+            </span>
           </div>
           <div className="stats grid">
             <Stats />
