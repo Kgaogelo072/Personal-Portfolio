@@ -16,8 +16,7 @@ const Home = () => {
                 <p className="home__description">
                 Full-stack developer with 2.5 years of commercial experience building and supporting
                 production web applications in fintech and payments, using C#/.NET, ASP.NET Core,
-                Angular/TypeScript, SQL Server and REST APIs. Currently a Software Development
-                Consultant at Trappist Systems on the Airvoucher payments and remittance platform.
+                Angular/TypeScript, SQL Server and REST APIs.
                 </p>
                 <Link to ="./about" className = "button">
                     More ABout Me{' '}
