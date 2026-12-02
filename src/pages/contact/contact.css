@@ -83,3 +83,29 @@
 .form__input-div {
   margin-top: 30px;
 }
+
+.contact__form .button:disabled {
+  cursor: wait;
+  opacity: 0.65;
+}
+.contact__form .form__control:disabled {
+  opacity: 0.8;
+}
+.contact__feedback:not(:empty) {
+  margin-top: 16px;
+  padding: 12px 16px;
+  border-radius: 12px;
+  border: 1px solid var(--border-color);
+  background: var(--container-color);
+  color: var(--title-color);
+  font-size: var(--small-font-size);
+  line-height: 1.6;
+}
+.contact__feedback--success {
+  border-left: 3px solid var(--first-color);
+  padding-left: 10px;
+}
+.contact__feedback--error {
+  border-left: 3px solid #d9534f;
+  padding-left: 10px;
+}
