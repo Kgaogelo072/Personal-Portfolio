@@ -127,14 +127,6 @@ export const resume = [
   },
   {
     id: 7,
-    category: "experience",
-    icon: <FaBriefcase />,
-    year: "Feb 2021 - Nov 2021",
-    title: "Academic Tutor: Engineering Drawing <span> Wits University </span>",
-    desc: "Tutored first-year Engineering Drawing students through marked tutorials, feedback and online consultations, including Autodesk and Solid Edge.",
-  },
-  {
-    id: 8,
     category: "education",
     icon: <FaGraduationCap />,
     year: "2023",
@@ -142,7 +134,7 @@ export const resume = [
     desc: "Full-stack web development training covering modern frontend, backend, APIs and databases.",
   },
   {
-    id: 9,
+    id: 8,
     category: "education",
     icon: <FaGraduationCap />,
     year: "2023",
